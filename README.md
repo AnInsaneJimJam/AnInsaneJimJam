@@ -9,7 +9,7 @@ I’m Anand, an electronics undergraduate at IIT Roorkee working on zero-knowled
 
 **[Deimos](https://github.com/BlocSoc-iitr/Deimos)** – Leading the open-source benchmark for zero-knowledge proofs on real phones: 3,500+ proofs, 7&nbsp;provers, 10&nbsp;hash functions, both iOS and Android. Rust, Flutter and a live dashboard.
 
-**[Aptos Distribution Markets](https://github.com/aryanbaranwal001/aptos_distribution_markets)** – A prediction market where you draw the future as a bell curve. Sharper call, bigger win. Wrote the Move core. 5th at the Aptos CTRL+MOVE hackathon.
+**[Aptos Distribution Markets](https://github.com/aryanbaranwal001/aptos_distribution_markets)** – Prediction market on bell curves. Built the Move AMM and its maths, accurate to 1&nbsp;part in 10,000,000. 5th of 190+ projects in a $100,000 hackathon.
 
 **[Bro](https://github.com/AnInsaneJimJam/bro)** – AI agent that runs your Shorts and Reels by chat or voice. Its 19&nbsp;tools find topics, write scripts, add captions, draft titles, then publish or schedule.
 
