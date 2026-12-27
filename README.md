@@ -7,7 +7,7 @@ I’m Anand, an electronics undergraduate at IIT Roorkee working on zero-knowled
 
 <picture><img width="425" height="1" alt="" src="assets/min-width.svg"></picture>
 
-**[Deimos](https://github.com/BlocSoc-iitr/Deimos)** – Leading the open-source benchmark for zero-knowledge proofs on real phones: 3,500+ proofs, 7&nbsp;provers, 10&nbsp;hash functions, 9&nbsp;devices. Rust, Flutter and a live dashboard.
+**[Deimos](https://github.com/BlocSoc-iitr/Deimos)** – Leading the open-source benchmark for zero-knowledge proofs on real phones: 3,500+ proofs, 7&nbsp;provers, 10&nbsp;hash functions, both iOS and Android. Rust, Flutter and a live dashboard.
 
 **[Aptos Distribution Markets](https://github.com/aryanbaranwal001/aptos_distribution_markets)** – Prediction markets on a full bell curve instead of yes or no, from Paradigm research. Wrote the core Move contract and its 18-decimal maths library (exp, ln, normal PDF). 5th at the Aptos CTRL+MOVE hackathon.
 
