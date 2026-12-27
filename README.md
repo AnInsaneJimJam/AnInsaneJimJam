@@ -1,26 +1,30 @@
-I’m Anand, an electronics undergraduate at IIT Roorkee. I build zero-knowledge proofs and, lately, AI agents.
+I’m Anand, an electronics undergraduate at IIT Roorkee working on zero-knowledge proofs and agentic systems.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/biscuit-dark.svg">
-  <img align="left" alt="A jam biscuit drawn in characters" src="assets/biscuit-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/jimjam-dark.svg">
+  <img align="left" alt="A jam biscuit drawn in characters" src="assets/jimjam-light.svg">
 </picture>
 
 <picture><img width="425" height="1" alt="" src="assets/min-width.svg"></picture>
 
-**[Deimos](https://github.com/BlocSoc-iitr/Deimos)** – Benchmarks zero-knowledge proofs on real phones: 7&nbsp;provers, 9&nbsp;phones and 3,500&nbsp;proofs so far.
+**[Deimos](https://github.com/BlocSoc-iitr/Deimos)** – Leading the open-source benchmark for zero-knowledge proofs on real phones: 3,500+ proofs, 7&nbsp;provers, 10&nbsp;hash functions, 9&nbsp;devices. Rust, Flutter and a live dashboard.
 
-**[zkSTARK](https://github.com/AnInsaneJimJam/zkSTARK-from-scratch)** – A STARK prover and verifier in Rust with no proving library: field arithmetic, Merkle trees, Fiat–Shamir, FRI.
+**[Aptos Distribution Markets](https://github.com/aryanbaranwal001/aptos_distribution_markets)** – Prediction markets on a full bell curve instead of yes or no, from Paradigm research. Wrote the core Move contract and its 18-decimal maths library (exp, ln, normal PDF). 5th at the Aptos CTRL+MOVE hackathon.
 
-**[SNARK](https://github.com/AnInsaneJimJam/snark-from-scratch)** – A pairing-based SNARK over BLS12-381 in JavaScript. Only the curve operations come from a library.
+**[Bro](https://github.com/AnInsaneJimJam/bro)** – AI agent that takes a short video from idea to published on YouTube and Instagram, driving 19&nbsp;tools by chat or voice. Built solo in 4&nbsp;days: 18,000&nbsp;lines of TypeScript, 22&nbsp;tables, 99&nbsp;tests.
 
-**[DisseK](https://github.com/AnInsaneJimJam/DisseK)** – Sells single lines of a document to people or AI agents, each with a Merkle proof. The rest stays hidden.
+**[DisseK](https://github.com/AnInsaneJimJam/DisseK)** – Marketplace where people and AI agents buy single lines of a document. Its Rust and WASM Merkle engine proves one line in a million with 640&nbsp;bytes, root on-chain.
 
-**[Sableye](https://github.com/AnInsaneJimJam/sableye)** – USDT checkout that a coding agent can add by itself: 12&nbsp;of&nbsp;12 trials passed. It can prepare refunds, never sign them.
-
-**[bro](https://github.com/AnInsaneJimJam/bro)** – Takes a short video from idea to published. Its AI assistant can do it all by chat, using the app’s own 19&nbsp;tools.
+**[zkSTARK](https://github.com/AnInsaneJimJam/zkSTARK-from-scratch)** – STARK prover and verifier in Rust with no proving library: 128-bit field, FRI, Merkle trees, Fiat–Shamir, plus a hash-based signature scheme on top.
 
 <br clear="left">
 
-**Open source** – Halo2 ([#304](https://github.com/ethereum/csp-benchmarks/pull/304)), Plonky2 ECDSA ([#306](https://github.com/ethereum/csp-benchmarks/pull/306)) and Plonky2 Keccak ([#238](https://github.com/ethereum/csp-benchmarks/pull/238)) in Ethereum’s [CSP benchmarks](https://github.com/ethereum/csp-benchmarks).
+### Open Source
 
-[Blog](https://blog.anandbansal.me) · [X](https://x.com/AnIdiotJimJam) · [Email](mailto:anand47bansal@gmail.com)
+- **[Ream](https://github.com/ReamLabs/ream/pull/1065)** – Fulu beacon state and proposer lookahead for an Ethereum client in Rust
+- **[Ethereum CSP Benchmarks](https://github.com/ethereum/csp-benchmarks)** – added [Halo2](https://github.com/ethereum/csp-benchmarks/pull/304), [Plonky2 ECDSA](https://github.com/ethereum/csp-benchmarks/pull/306) and [Plonky2 Keccak](https://github.com/ethereum/csp-benchmarks/pull/238)
+- **[Compose](https://github.com/Perfect-Abstractions/Compose/pull/237)** – fixed the ownership storage layout, wrote [64 ERC-165 tests](https://github.com/Perfect-Abstractions/Compose/pull/232) and [gas benchmarks](https://github.com/Perfect-Abstractions/Compose/pull/251) up to 50,000 selectors
+
+### Contact
+
+[anand47bansal@gmail.com](mailto:anand47bansal@gmail.com) · [X](https://x.com/AnIdiotJimJam) · [Blog](https://blog.anandbansal.me)
