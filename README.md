@@ -1,27 +1,26 @@
-<div align="center">
+I’m Anand, an electronics undergraduate at IIT Roorkee. I build zero-knowledge proofs and, lately, AI agents.
 
-<!-- Pacman Contribution Graphs -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aninsanejimjam/aninsanejimjam/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aninsanejimjam/aninsanejimjam/output/pacman-contribution-graph.svg">
-  <img alt="Aapsi's Pacman contribution graph" src="https://raw.githubusercontent.com/aninsanejimjam/aninsanejimjam/output/pacman-contribution-graph.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/biscuit-dark.svg">
+  <img align="left" alt="A jam biscuit drawn in characters" src="assets/biscuit-light.svg">
 </picture>
 
-<br><br>
+<picture><img width="425" height="1" alt="" src="assets/min-width.svg"></picture>
 
-</div>
+**[Deimos](https://github.com/BlocSoc-iitr/Deimos)** – Benchmarks zero-knowledge proofs on real phones: 7&nbsp;provers, 9&nbsp;phones and 3,500&nbsp;proofs so far.
 
-# 💫 Hi, I'm Anand Bansal
-I'm a second-year undergraduate at IIT Roorkee with a strong interest for blockchain technologies, particularly decentralized finance and zero knowledge proofs. I love contributing to open-source projects, learning from real-world codebases, and building tools that push the ecosystem forward. I'm always excited to experiment, collaborate, and work on innovative ideas.
+**[zkSTARK](https://github.com/AnInsaneJimJam/zkSTARK-from-scratch)** – A STARK prover and verifier in Rust with no proving library: field arithmetic, Merkle trees, Fiat–Shamir, FRI.
 
+**[SNARK](https://github.com/AnInsaneJimJam/snark-from-scratch)** – A pairing-based SNARK over BLS12-381 in JavaScript. Only the curve operations come from a library.
 
-## 🌐 Socials:
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/AnIdiotJimJam) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:anand47bansal@gmail.com) 
+**[DisseK](https://github.com/AnInsaneJimJam/DisseK)** – Sells single lines of a document to people or AI agents, each with a Merkle proof. The rest stays hidden.
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Solidity](https://img.shields.io/badge/Solidity-%23363636.svg?style=for-the-badge&logo=solidity&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-# 📊 GitHub Stats:
-![](https://nirzak-streak-stats.vercel.app/?user=aninsanejimjam&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=aninsanejimjam&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+**[Sableye](https://github.com/AnInsaneJimJam/sableye)** – USDT checkout that a coding agent can add by itself: 12&nbsp;of&nbsp;12 trials passed. It can prepare refunds, never sign them.
 
-[![](https://visitcount.itsvg.in/api?id=aninsanejimjam&icon=0&color=0)](https://visitcount.itsvg.in)
+**[bro](https://github.com/AnInsaneJimJam/bro)** – Takes a short video from idea to published. Its AI assistant can do it all by chat, using the app’s own 19&nbsp;tools.
+
+<br clear="left">
+
+**Open source** – Halo2 ([#304](https://github.com/ethereum/csp-benchmarks/pull/304)), Plonky2 ECDSA ([#306](https://github.com/ethereum/csp-benchmarks/pull/306)) and Plonky2 Keccak ([#238](https://github.com/ethereum/csp-benchmarks/pull/238)) in Ethereum’s [CSP benchmarks](https://github.com/ethereum/csp-benchmarks).
+
+[Blog](https://blog.anandbansal.me) · [X](https://x.com/AnIdiotJimJam) · [Email](mailto:anand47bansal@gmail.com)
