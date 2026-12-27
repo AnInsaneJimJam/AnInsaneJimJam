@@ -9,11 +9,11 @@ I’m Anand, an electronics undergraduate at IIT Roorkee working on zero-knowled
 
 **[Deimos](https://github.com/BlocSoc-iitr/Deimos)** – Leading the open-source benchmark for zero-knowledge proofs on real phones: 3,500+ proofs, 7&nbsp;provers, 10&nbsp;hash functions, both iOS and Android. Rust, Flutter and a live dashboard.
 
-**[Aptos Distribution Markets](https://github.com/aryanbaranwal001/aptos_distribution_markets)** – Prediction markets on a full bell curve instead of yes or no, from Paradigm research. Wrote the core Move contract and its 18-decimal maths library (exp, ln, normal PDF). 5th at the Aptos CTRL+MOVE hackathon.
+**[Aptos Distribution Markets](https://github.com/aryanbaranwal001/aptos_distribution_markets)** – A prediction market where you draw the future as a bell curve. Sharper call, bigger win. Wrote the Move core. 5th at the Aptos CTRL+MOVE hackathon.
 
-**[Bro](https://github.com/AnInsaneJimJam/bro)** – AI agent with 19&nbsp;tools that runs your YouTube Shorts and Instagram Reels by chat or voice. It finds topics in your niche, writes the script, captions the video from its audio, drafts the title and description, then publishes or schedules it.
+**[Bro](https://github.com/AnInsaneJimJam/bro)** – AI agent that runs your Shorts and Reels by chat or voice. Its 19&nbsp;tools find topics, write scripts, add captions, draft titles, then publish or schedule.
 
-**[DisseK](https://github.com/AnInsaneJimJam/DisseK)** – Marketplace where people and AI agents buy single lines of a document. Its Rust and WASM Merkle engine proves one line in a million with 640&nbsp;bytes, root on-chain.
+**[DisseK](https://github.com/AnInsaneJimJam/DisseK)** – Marketplace where people and AI agents buy single lines of a document. Its Rust and WASM Merkle engine proves 1&nbsp;line in 1,000,000 with 640&nbsp;bytes, root on-chain.
 
 **[zkSTARK](https://github.com/AnInsaneJimJam/zkSTARK-from-scratch)** – STARK prover and verifier in Rust with no proving library: 128-bit field, FRI, Merkle trees, Fiat–Shamir, plus a hash-based signature scheme on top.
 
